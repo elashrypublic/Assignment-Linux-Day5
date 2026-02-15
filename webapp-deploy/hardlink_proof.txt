@@ -1,0 +1,2 @@
+2410686 -rw-rw-r-- 2 u1 u1 43 Feb 15 19:09 /home/u1/Desktop/Assignment-Linux-Day5/webapp-deploy/backup/production_settings.conf
+2410686 -rw-rw-r-- 2 u1 u1 43 Feb 15 19:09 /home/u1/Desktop/Assignment-Linux-Day5/webapp-deploy/config/app_settings.conf
